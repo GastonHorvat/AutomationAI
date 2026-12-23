@@ -14,7 +14,7 @@ import { Icon } from 'astro-icon/components';
  * Interface que define la estructura de cada beneficio
  * @property {string} iconName - Nombre del icono en formato "paquete:nombre-icono"
  * @property {string} title - Título del beneficio
- * @property {string} description - Descripción del beneficio (puede contener HTML para destacar porcentajes)
+ * @property {string} description - Descripción del beneficio
  */
 interface Benefit {
   iconName: string;
@@ -34,22 +34,22 @@ interface Benefit {
   {
     iconName: "mdi:clock-fast",
     title: "Significant Time Savings",
-    description: `Reduce time spent on manual, repetitive tasks by up to <span class="highlight-percentage">70%</span>, freeing up valuable resources for higher-impact activities.`
+    description: `Spend less time on manual, repetitive tasks and free up people for higher-impact work.`
   },
   {
     iconName: "mdi:chart-line",
     title: "Increased Productivity",
-    description: `Boost overall productivity by up to <span class="highlight-percentage">35%</span> through process optimization and bottleneck elimination.`
+    description: `Streamline processes and remove bottlenecks in day-to-day work.`
   },
   {
     iconName: "mdi:account-heart-outline",
     title: "Enhanced Customer Experience",
-    description: `Improve customer satisfaction scores by up to <span class="highlight-percentage">45%</span> with faster, more accurate responses to inquiries.`
+    description: `Give your customers faster, more accurate answers to their questions.`
   },
   {
     iconName: "mdi:finance",
-    title: "Significant ROI",
-    description: `Achieve an average Return on Investment of up to <span class="highlight-percentage">300%</span> within the first year, driven by reduced operational costs and increased revenue.`
+    title: "Measurable Return",
+    description: `We agree up front on how results will be measured, so you can compare cost and benefit with your own data.`
   }
 ];
 
